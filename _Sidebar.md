@@ -2,4 +2,4 @@
 * О проекте Women Create Club
 
 **Инструкции**
-* GitFlow
+* [GitFlow](https://github.com/AttractorSchool/ESPD-APHP1/wiki/GitFlow)
