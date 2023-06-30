@@ -10,4 +10,4 @@
 * [Environ](https://github.com/AttractorSchool/ESPD-APHP1/wiki/Environ)
 
 **Материалы команды**
-* [Отчет](https://github.com/AttractorSchool/ESPD-APHP1/wiki/Отчет)
+* [Отчеты](https://github.com/AttractorSchool/ESPD-APHP1/wiki/Отчеты)
